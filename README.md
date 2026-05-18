@@ -2,7 +2,7 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
 Computer Engineering student focused on **low-level embedded systems development**.
 
@@ -12,7 +12,7 @@ My focus is not frameworks or abstractions — it is understanding how systems a
 
 ---
 
-## ⚙️ Engineering Focus
+## Engineering Focus
 
 - Bare-metal firmware development
 - Register-level peripheral control
@@ -24,7 +24,7 @@ My focus is not frameworks or abstractions — it is understanding how systems a
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 - C (primary)
@@ -54,7 +54,7 @@ My focus is not frameworks or abstractions — it is understanding how systems a
 
 ---
 
-## 🧩 Assembly Knowledge
+## Assembly Knowledge
 
 - CPU registers and instruction execution
 - Stack operations and function call behavior
@@ -65,7 +65,7 @@ My focus is not frameworks or abstractions — it is understanding how systems a
 
 ---
 
-## 🔌 PIC16F887 Experience
+## PIC16F887 Experience
 
 - Register-level GPIO control (TRIS, PORT, LAT)
 - Timer modules (Timer0, Timer1)
@@ -76,7 +76,7 @@ My focus is not frameworks or abstractions — it is understanding how systems a
 
 ---
 
-## 🧠 System-Level Understanding
+## System-Level Understanding
 
 - Memory organization (Flash, SRAM, stack)
 - Interrupt vector tables and handling
@@ -87,7 +87,7 @@ My focus is not frameworks or abstractions — it is understanding how systems a
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 ### Phase 1 — AVR Bare Metal
 - GPIO, Timers, Interrupts, ADC, UART
@@ -108,6 +108,6 @@ My focus is not frameworks or abstractions — it is understanding how systems a
 
 ---
 
-## 🎯 Goal
+## Goal
 
 To become a strong embedded systems engineer capable of designing and implementing reliable, efficient, and real-time hardware-software systems from scratch.
