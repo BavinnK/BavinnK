@@ -1,113 +1,34 @@
-# BAVIN — Embedded Systems Engineer
+# Bavin Kawa — Embedded Systems Engineer
+
+Computer Engineering student focused on **bare-metal embedded systems** and hardware-software co-design. I build firmware from the ground up in C and assembly—writing register-level drivers, configuring clock trees and bus matrices, and debugging directly on silicon without HAL or framework bloat.
 
 ---
 
-## About Me
+## Core Focus
 
-Computer Engineering student focused on **low-level embedded systems development**.
-
-I work close to the hardware, building systems from the ground up using C and assembly, interacting directly with microcontroller registers, interrupts, and peripherals.
-
-My focus is not frameworks or abstractions — it is understanding how systems actually behave at the hardware level.
-
----
-
-## Engineering Focus
-
-- Bare-metal firmware development
-- Register-level peripheral control
-- Interrupt-driven system design
-- DMA-based data handling
-- Real-time system behavior
-- Hardware/software interaction
-- Debugging using hardware tools (debugger, oscilloscope, logic analyzer)
+- **Bare-Metal Firmware:** Register-level peripheral drivers in C and Assembly (ARM, AVR, PIC)
+- **Memory & Bus Architecture:** DMA pipelines, zero-copy double buffering, cache coherency, linker scripts, and deterministic execution
+- **Hardware & PCB Design:** Custom schematic capture and PCB layout in EasyEDA (RP2350A, USB-C, QSPI flash/PSRAM routing)
+- **Real-Time & Industrial Control:** Latency/jitter benchmarking, RTOS/PREEMPT_RT Linux, and Siemens PLC integration
+- **Hardware Bring-Up:** Manual pinout verification, SWD/JTAG debugging, oscilloscope and logic analyzer signal tracing
 
 ---
 
-## Tech Stack
+## Technical Stack
 
-### Languages
-- C (primary)
-- C++
-- Assembly (ARM / AVR / PIC)
-
-### Architectures
-- AVR (ATmega328P)
-- ARM Cortex-M (STM32F4 series)
-- PIC16F887
-
-### Protocols & Peripherals
-- UART
-- SPI
-- I2C
-- PWM
-- ADC
-- DMA
-- NVIC / Interrupt systems
-
-### Tools
-- Git / GitHub
-- STM32CubeIDE / GCC toolchain
-- MPLAB X IDE (PIC development)
-- Debugging via SWD / JTAG / ICD
-- Oscilloscope & Logic Analyzer
+| Domain | Details |
+| :--- | :--- |
+| **Languages** | C (primary), C++, Assembly (ARM Cortex-M, AVR, PIC) |
+| **MCUs & SoCs** | STM32H7 (Cortex-M7), STM32F4 (Cortex-M4), RP2350, ATmega328P, PIC16F887, Raspberry Pi 4 |
+| **Peripherals & Buses** | UART, SPI, I2C, PWM, ADC, Timers, EXTI/NVIC, DMA/MDMA, DCMI (Camera), AXI/AHB/DTCM/ITCM |
+| **Tools & EDA** | STM32CubeIDE, GCC Toolchain, MPLAB X, EasyEDA, Siemens TIA Portal, MATLAB/Simulink, Git |
+| **Lab Gear** | ST-LINK/V2 (SWD/JTAG), Oscilloscope, Logic Analyzer, Multimeter |
 
 ---
 
-## Assembly Knowledge
+## Engineering Work
 
-- CPU registers and instruction execution
-- Stack operations and function call behavior
-- Interrupt entry and exit sequences
-- Memory-mapped I/O access
-- Bit-level manipulation and control
-- Understanding compiler-generated behavior
-
----
-
-## PIC16F887 Experience
-
-- Register-level GPIO control (TRIS, PORT, LAT)
-- Timer modules (Timer0, Timer1)
-- Interrupt handling (INTCON and peripheral interrupts)
-- ADC configuration and usage
-- Peripheral interfacing and timing control
-- Understanding of 8-bit microcontroller architecture
-
----
-
-## System-Level Understanding
-
-- Memory organization (Flash, SRAM, stack)
-- Interrupt vector tables and handling
-- Clock configuration and system timing
-- Peripheral register mapping
-- Boot process of microcontrollers
-- Deterministic execution in embedded systems
-
----
-
-## Roadmap
-
-### Phase 1 — AVR Bare Metal
-- GPIO, Timers, Interrupts, ADC, UART
-- Direct register programming
-- Completed multiple hardware-based projects
-
-### Phase 2 — ARM Cortex-M (STM32)
-- NVIC, DMA, peripherals at register level
-- Driver development without HAL dependency
-- FreeRTOS integration
-- Real-time system design
-
-### Phase 3 — Systems Expansion
-- Deeper RTOS concepts
-- Embedded Linux fundamentals
-- PCB design and hardware integration
-- Advanced communication protocols and system design
-
----
-
-## Goal
-
-To become a strong embedded systems engineer capable of designing and implementing reliable, efficient, and real-time hardware-software systems from scratch.
+- **Deterministic Vision-to-Actuation Benchmarking:** Measuring end-to-end latency and timing jitter across bare-metal STM32H723 (OV7670 over DCMI + DMA at 550 MHz) vs. Linux/PREEMPT_RT on Raspberry Pi 4 driving industrial pneumatic actuators.
+- **Custom RP2350A Development Board:** Designing a custom microcontroller board from scratch in EasyEDA with USB-C, 128-Mbit QSPI flash, optional PSRAM isolation, and castellated headers.
+- **STM32F446RE Bare-Metal Driver Library:** Built register-level C drivers (`GPIO`, `UART`, `SPI`, `I2C`, `ADC`, `DMA`, `TIM`, `EXTI`) directly from reference manuals with zero HAL dependency.
+- **8-Bit Foundations (AVR & PIC16F887):** Register-level timers, interrupts, ADC, and assembly-level stack/execution control on ATmega328P and PIC16F887.
